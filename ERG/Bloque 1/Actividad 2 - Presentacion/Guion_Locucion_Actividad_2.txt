@@ -1,0 +1,88 @@
+GUION DE NARRACIÓN — ACTIVIDAD 2 (BLOQUE 1)
+Presentación: Principios de la Ergonomía en el Trabajo (Norma COVENIN 2273-91)
+Archivo base: Ergonomics protects the work — and the worker.pptx.pptx
+
+============================================================
+[DIAPOSITIVA 1 — Portada]
+============================================================
+En pantalla:
+- Principios de la Ergonomía en el Trabajo
+- NORMA COVENIN 2273-91
+
+Diálogo para narrar:
+"Hola compañeros, ¿cómo están? Hoy quiero compartir con ustedes una presentación breve y muy práctica sobre los principios de la ergonomía en los lugares de trabajo, tal como están establecidos en la normativa legal venezolana, específicamente en la Norma COVENIN 2273-91.
+
+Muchas veces pensamos que las molestias en la espalda, el cansancio visual o la fatiga al final del turno son algo normal del trabajo, pero en realidad la ergonomía existe precisamente para adaptar el puesto, el ambiente y las tareas a nosotros —y no al revés—. Vamos a repasar los tres pilares fundamentales que contempla esta norma."
+
+============================================================
+[DIAPOSITIVA 2 — Concepción del Espacio y los Medios de Trabajo]
+============================================================
+En pantalla:
+1. Posturas Corporales Neutras
+2. Altura del Plano de Trabajo
+3. Zonas de Alcance Óptimas
+4. Alternancia Postural
+5. Medios de Trabajo
+
+Diálogo para narrar:
+"El primer gran pilar es la concepción del espacio y los medios de trabajo, que busca que las dimensiones de nuestro puesto se adapten a nuestro cuerpo. Aquí aplicamos cinco principios clave:
+
+Primero, mantener posturas corporales neutras. Nuestro puesto debe permitirnos trabajar en posiciones naturales y relajadas, evitando doblar el cuello, encorvar la espalda o torcer la columna, ya que eso genera lesiones con el tiempo.
+
+Segundo, la altura del plano de trabajo, que se regula según la altura de nuestros codos: si hacemos tareas de precisión, la superficie debe quedar ligeramente por encima del codo; para esfuerzos medios, justo al nivel del codo; y si debemos aplicar fuerza o manejar cargas pesadas, un poco por debajo para aprovechar el peso del cuerpo.
+
+Tercero, las zonas de alcance óptimas. Todo lo que usamos con frecuencia debe estar cerca, al alcance sin tener que estirar por completo el brazo ni inclinar el tronco, evitando movimientos innecesarios y sobrecarga en los hombros.
+
+Cuarto, la alternancia postural. Ninguna postura es buena si la mantenemos fija por horas. Lo ideal es poder alternar voluntariamente entre trabajar sentados y de pie para aliviar los músculos y mejorar la circulación.
+
+Y quinto, los medios de trabajo. Si trabajamos sentados, la silla debe tener regulación de altura, buen soporte lumbar y base estable; y las herramientas manuales deben tener empuñaduras cómodas y antideslizantes que repartan la presión en toda la palma de la mano."
+
+============================================================
+[DIAPOSITIVA 3 — Concepción del Ambiente de Trabajo]
+============================================================
+En pantalla:
+- Ambiente Térmico e Higrométrico
+- Iluminación Visual
+- Ruido y Acústica
+- Vibraciones Mecánicas
+
+Diálogo para narrar:
+"El segundo pilar es la concepción del ambiente de trabajo, es decir, las condiciones físicas que nos rodean en el área laboral para que no agoten nuestros sentidos ni afecten nuestra salud:
+
+Por un lado, el ambiente térmico e higrométrico: la temperatura, la humedad y la ventilación deben ajustarse al esfuerzo físico de cada tarea. Un trabajo de alto esfuerzo físico necesita un ambiente más fresco que un trabajo de oficina, porque el exceso de calor genera fatiga y nos hace perder la concentración.
+
+En cuanto a la iluminación visual, necesitamos un nivel de luz adecuado según el detalle de la tarea, pero sin reflejos molestos en las pantallas ni deslumbramientos directos, protegiendo así la vista y evitando errores.
+
+Respecto al ruido y la acústica, es fundamental controlar el ruido desde su fuente. Un nivel sonoro excesivo no solo puede causar pérdida auditiva, sino que también aumenta la fatiga mental e impide escuchar instrucciones claras o señales de alarma importantes.
+
+Y finalmente, las vibraciones mecánicas: cuando trabajamos con máquinas o equipos que vibran, estos deben aislarse y contar con asientos o empuñaduras antivibratorias para prevenir trastornos circulatorios y neurológicos a largo plazo."
+
+============================================================
+[DIAPOSITIVA 4 — Concepción de los Procesos de Trabajo]
+============================================================
+En pantalla:
+1. Ritmos de Trabajo y Monotonía
+2. Régimen de Descansos y Pausas
+3. Sobrecarga e Infracarga Mental
+
+Diálogo para narrar:
+"El tercer pilar trata sobre la concepción de los procesos de trabajo, es decir, cómo se organiza el ritmo y la carga de nuestras actividades durante la jornada:
+
+Primero, los ritmos de trabajo y la monotonía. Deben evitarse ritmos mecánicos rígidos que no permitan respirar ni ajustarse. Cuando una tarea es muy repetitiva, conviene alternarla con otras actividades que activen distintos grupos musculares, porque la monotonía extrema genera desatención y aumenta el riesgo de accidentes.
+
+Segundo, el régimen de descansos y pausas. Es clave incorporar micropausas y estiramientos breves —como los que muestran los stickers de la presentación— antes de que la fatiga muscular o visual se acumule y se vuelva difícil de recuperar al final del día.
+
+Y tercero, cuidar tanto la sobrecarga como la infracarga mental. La información, instrucciones y señales con las que trabajamos deben ser claras y manejables: tanto saturarnos con demasiados datos bajo presión como caer en una rutina demasiado pasiva pueden provocar fallos operativos."
+
+============================================================
+[DIAPOSITIVA 5 — ¡Gracias por su atención!]
+============================================================
+En pantalla:
+- ¡Gracias por su atención!
+- Aplicar la ergonomía cuida nuestra salud, reduce la fatiga y hace más seguro nuestro trabajo diario.
+- ¡Tu postura y tu entorno de trabajo importan!
+
+Diálogo para narrar:
+"En resumen, aplicar los principios de la Norma COVENIN 2273-91 en nuestro espacio, en nuestro ambiente y en la forma en que organizamos nuestros procesos diarios cuida directamente nuestra salud, reduce la fatiga y hace nuestro trabajo mucho más seguro y llevadero.
+
+Recuerden: su postura, sus pausas y su entorno de trabajo importan todos los días. ¡Muchísimas gracias por su atención!"

@@ -1,0 +1,88 @@
+================================================================================
+TOXICOLOGIA (TOX-443) - BLOQUE ACADEMICO 2: MANEJO Y DESCONTAMINACION
+Summary of the 3 Evaluated Activities
+================================================================================
+
+Window & Weight : 23/11/2026 to 05/12/2026 - 05 pts in Moodle
+                  (20 pts / 2da Nota de TernaNet)
+Current Status  : 2 of 3 submitted ("Los Informantes" & "El Registro" ENTREGADO 04/12/2026)
+Virtual Tutor   : Prof. Isneidy Contreras
+
+--------------------------------------------------------------------------------
+1st Activity: "Los Informantes" (Infographic) - [ENTREGADO 04/12/2026]
+--------------------------------------------------------------------------------
+- Deliverable:
+  Design an infographic (you can use Canva or any design tool of your choice).
+
+- Topics to cover (first part of Bloque 2):
+  1. Materiales Peligrosos (what they are, NFPA definition).
+  2. Implicaciones (safety, health, and environmental implications of
+     accidental chemical releases).
+  3. Rombo de Identificacion NFPA 704 ("Rombo-704"): explain/develop each
+     hazard category/color and the 0-4 numbering scale.
+
+- Submission requirements:
+  * Upload the file or access link directly in the Moodle assignment.
+  * Max file size: 500 KB (if uploading an image/file).
+  * Linked Moodle resources:
+    - Canva: https://www.canva.com/es_mx/crear/infografias/
+    - File size optimization:
+      https://cidclearning.com/portal/optimizar-el-peso-de-tu-archivo/
+
+--------------------------------------------------------------------------------
+2nd Activity: "El Registro" (Database)
+--------------------------------------------------------------------------------
+- Deliverable:
+  Build a database on Mecanismos de Descontaminacion (Decontamination
+  Mechanisms).
+
+- Required contents:
+  Include informational resources, videos, and documented real cases showing
+  where each decontamination method is used:
+  1. Metodos Fisicos (from Bloque 2 material: Dilucion, Escobillado y raspado,
+     Absorcion y Adsorcion).
+  2. Metodos Quimicos (from Bloque 2 material: Degradacion Quimica,
+     Neutralizacion, Desinfeccion).
+
+- Required fields for each documented case:
+  * Fecha, ciudad, pais (Date, city, country)
+  * Empresa (Company)
+  * Breve reporte: where, how, and when the accident originated, and results
+    of the process ("donde, como y cuando se origino el accidente y resultados
+    del proceso").
+
+- Submission requirements:
+  * Save the file locally as: "nombre apellido + base de datos"
+  * Submit the URL or link in the Moodle assignment.
+  * Linked Moodle resource:
+    - Database management systems:
+      https://www.stackscale.com/es/blog/sistemas-administracion-bases-datos-populares/
+
+--------------------------------------------------------------------------------
+3rd Activity: "Diagrama de Procesos" (Process Diagram / Flowchart)
+--------------------------------------------------------------------------------
+- Deliverable:
+  Design a process diagram / flowchart ("Diagrama de Procesos").
+
+- Topics to cover (from Bloque 2 material):
+  1. Linea completa del proceso de Descontaminacion (full decontamination
+     process flow, including primary/secondary decontamination and methods).
+  2. Funcionamiento de los corredores de descontaminacion (how Contamination
+     Reduction Corridors / CRC operate: zones, hot line, stations, PPE
+     staging outside the CRC, entry/exit control).
+
+- Submission requirements:
+  * Name the file: "nombreapellido + diagrama"
+    (example given in Moodle: analopezdiagrama)
+  * Upload the file directly in the Moodle assignment.
+  * Max file size: 500 KB.
+  * Linked Moodle resources:
+    - Flowchart guide: https://geekflare.com/es/create-flowchart/
+    - File size optimization:
+      https://cidclearning.com/portal/optimizar-el-peso-de-tu-archivo/
+
+================================================================================
+Sources:
+- Contenido_Moodle_Raw/Bloque 2 TOX (Raw Content)/
+- TOX/ESTADO Y CRONOGRAMA - TOXICOLOGIA (TOX).docx
+================================================================================
