@@ -2,82 +2,43 @@
 **Presentación:** `Ergonomics protects the work — and the worker.pptx.pptx`  
 **Tema:** Principios de la Ergonomía en el Trabajo (Norma COVENIN 2273-91)  
 **Público:** Docente / Presentación académica (YouTube)  
-**Duración estimada:** ~2 minutos 45 segundos – 3 minutos 15 segundos
-
-> **Consejo para grabar:** Como las diapositivas ya muestran la definición resumida de cada punto, no leas el texto palabra por palabra. Usa este guion para **explicarlo de forma clara y natural**, como una exposición profesional en video.
+**Duración estimada:** ~2 minutos 30 segundos – 3 minutos
 
 ---
 
 ## DIAPOSITIVA 1 — Portada
-**En pantalla:**
-- *Principios de la Ergonomía en el Trabajo*
-- *NORMA COVENIN 2273-91*
-
-**Guion (~15–20 seg):**
-> "Buenos días / buenas tardes profesor, mi nombre es Eduardo González. En esta presentación voy a exponer los **principios de la ergonomía en los lugares de trabajo**, establecidos en la normativa legal venezolana a través de la **Norma COVENIN 2273-91**.
+> "Buenos días profesor, mi nombre es Eduardo González. Hoy voy a presentar los **principios de la ergonomía en los lugares de trabajo**, basados en la normativa legal venezolana, específicamente en la **Norma COVENIN 2273-91**.
 >
-> El objetivo de la ergonomía es adaptar el puesto, el ambiente y la organización de las tareas a las capacidades del trabajador, y no al revés, para prevenir lesiones, reducir la fatiga y mejorar la seguridad laboral. A continuación, vamos a revisar los tres pilares fundamentales que contempla esta norma."
+> La idea central de la ergonomía es sencilla: adaptar el puesto, el ambiente y las tareas a la persona, y no al revés, para cuidar la salud y trabajar de forma más segura. Veamos los tres pilares que plantea esta norma."
 
 ---
 
 ## DIAPOSITIVA 2 — Concepción del Espacio y los Medios de Trabajo
-**En pantalla:**
-1. *Posturas Corporales Neutras*
-2. *Altura del Plano de Trabajo*
-3. *Zonas de Alcance Óptimas*
-4. *Alternancia Postural*
-5. *Medios de Trabajo*
-
-**Guion (~55–65 seg):**
-> "El primer pilar es la **concepción del espacio y los medios de trabajo**, es decir, cómo está diseñado físicamente nuestro puesto para que se ajuste a nuestro cuerpo:
+> "El primer pilar tiene que ver con el **espacio y los medios de trabajo**, es decir, cómo está diseñado físicamente el puesto para que se ajuste a nuestro cuerpo.
 >
-> - **Primero, las posturas corporales neutras:** la idea es trabajar en una posición natural y relajada. Si tenemos que encorvar la espalda, doblar mucho el cuello o torcer el torso para alcanzar algo, con el tiempo aparecen las lesiones.
-> - **Segundo, la altura del plano de trabajo:** no todas las mesas sirven para todo. La referencia siempre es la altura de nuestros codos: si hacemos trabajo de precisión, la superficie va un poco más arriba del codo; para tareas normales o esfuerzo medio, justo al nivel del codo; y si toca hacer fuerza o cargar peso, un poco más abajo para ayudarnos con el peso del cuerpo.
-> - **Tercero, las zonas de alcance óptimas:** lo que usamos todo el día —herramientas, teclado, documentos— debe estar cerca, sin tener que estirar por completo el brazo ni inclinarnos hacia adelante.
-> - **Cuarto, la alternancia postural:** incluso la mejor postura cansa si la mantenemos fija por horas. Lo ideal es poder alternar entre trabajar sentados y de pie para soltar la musculatura y activar la circulación.
-> - **Y quinto, los medios de trabajo:** si trabajamos sentados, la silla debe regularse en altura y dar buen apoyo lumbar; y si usamos herramientas manuales, deben tener mangos cómodos que repartan la presión en la palma y no nos lastimen la mano."
+> Todo empieza por permitir **posturas neutras y relajadas**, evitando que tengamos que torcer la espalda o forzar el cuello. Para lograrlo, la **altura de la superficie de trabajo** se ajusta según nuestros codos: un poco más arriba si hacemos tareas de precisión, al nivel del codo para esfuerzos medios, y un poco más abajo cuando toca aplicar fuerza.
+>
+> Además, lo que usamos con frecuencia debe quedar en **zonas de alcance cómodas**, sin tener que estirar todo el brazo, y el puesto debería permitir **alternar entre estar sentado y de pie** para no sobrecargar los músculos. Por último, los **medios de trabajo** también cuentan: una silla con buen soporte lumbar y altura regulable, o herramientas con mangos cómodos que repartan bien la presión en la mano."
 
 ---
 
 ## DIAPOSITIVA 3 — Concepción del Ambiente de Trabajo
-**En pantalla:**
-- *Ambiente Térmico e Higrométrico*
-- *Iluminación Visual*
-- *Ruido y Acústica*
-- *Vibraciones Mecánicas*
-
-**Guion (~45–55 seg):**
-> "El segundo pilar es la **concepción del ambiente de trabajo**, que tiene que ver con las condiciones físicas que nos rodean durante el turno:
+> "El segundo pilar es el **ambiente de trabajo**, que abarca las condiciones físicas que nos rodean durante la jornada.
 >
-> - **Ambiente térmico e higrométrico:** la temperatura, la humedad y la ventilación deben ir acorde al esfuerzo físico que hacemos. Un trabajo físico pesado necesita un espacio más fresco que una oficina, porque el exceso de calor agota rápido y nos hace perder concentración.
-> - **Iluminación visual:** necesitamos buena luz según el detalle de la tarea, pero evitando reflejos molestos en las pantallas o luces que nos encandilen, ya que eso genera fatiga visual y errores.
-> - **Ruido y acústica:** el ruido debe controlarse desde la fuente que lo produce. No se trata solo de cuidar el oído a largo plazo, sino también de evitar el estrés y poder escuchar con claridad instrucciones o alarmas de seguridad.
-> - **Vibraciones mecánicas:** cuando operamos máquinas o vehículos que vibran, es clave aislar esos equipos y usar asientos o empuñaduras antivibratorias para prevenir molestias circulatorias y nerviosas con los años."
+> Aquí influye mucho el **ambiente térmico**: la temperatura, la humedad y la ventilación deben ajustarse al esfuerzo de la tarea, porque trabajar con calor excesivo agota rápido y hace perder concentración. Lo mismo pasa con la **iluminación**, que debe ser suficiente para ver bien sin generar reflejos molestos en pantallas ni deslumbramientos.
+>
+> También es clave controlar el **ruido desde su origen**, no solo para proteger la audición a largo plazo, sino para poder comunicarnos con claridad y escuchar alertas. Y si se trabaja con máquinas que generan **vibraciones**, es fundamental aislarlas o usar equipos antivibratorios para evitar problemas circulatorios o nerviosos con el tiempo."
 
 ---
 
 ## DIAPOSITIVA 4 — Concepción de los Procesos de Trabajo
-**En pantalla:**
-1. *Ritmos de Trabajo y Monotonía*
-2. *Régimen de Descansos y Pausas*
-3. *Sobrecarga e Infracarga Mental*
-
-**Guion (~35–45 seg):**
-> "El tercer pilar es la **concepción de los procesos de trabajo**, que se enfoca en cómo se organiza el ritmo y la carga mental de nuestras actividades:
+> "El tercer pilar es la **concepción de los procesos de trabajo**, enfocado en cómo se organiza el ritmo y la carga mental del día a día.
 >
-> - **Primero, ritmos de trabajo y monotonía:** hay que evitar ritmos mecánicos rígidos que no dejan margen para ajustarse. Cuando una tarea es muy repetitiva, conviene rotar o alternarla con otras para no sobrecargar siempre los mismos músculos y evitar que la monotonía nos haga perder atención.
-> - **Segundo, régimen de descansos y pausas:** hacer micropausas breves y estirar un par de minutos durante la jornada evita que la fatiga se acumule hasta volverse difícil de recuperar.
-> - **Y tercero, sobrecarga e infracarga mental:** tanto saturarnos con demasiada información bajo presión como caer en una rutina demasiado pasiva aumentan el riesgo de cometer fallos. La información y las señales de trabajo deben ser claras y manejables."
+> Por un lado, conviene evitar ritmos mecánicos rígidos y **alternar tareas muy repetitivas**, porque la monotonía termina provocando desatención y accidentes. Por otro, es importante incluir **micropausas y descansos breves** antes de que la fatiga se acumule. Y finalmente, cuidar la **carga mental**: la información y las instrucciones deben ser claras y manejables, evitando tanto saturar al trabajador bajo presión como caer en una rutina demasiado pasiva."
 
 ---
 
 ## DIAPOSITIVA 5 — Cierre
-**En pantalla:**
-- *¡Gracias por su atención!*
-- *Aplicar la ergonomía cuida nuestra salud, reduce la fatiga y hace más seguro nuestro trabajo diario.*
-- *¡Tu postura y tu entorno de trabajo importan!*
-
-**Guion (~10–15 seg):**
-> "En conclusión, aplicar la **Norma COVENIN 2273-91** en el diseño del espacio, en el control del ambiente y en la organización de los procesos diarios protege la salud del trabajador, reduce la fatiga y hace el trabajo mucho más seguro y eficiente.
+> "En resumen, aplicar la **Norma COVENIN 2273-91** en el espacio, el ambiente y los procesos diarios reduce la fatiga, previene lesiones y hace el trabajo mucho más seguro.
 >
-> Como destaca el cierre de la presentación: **tu postura y tu entorno de trabajo importan**. Muchas gracias por su atención."
+> Como dice el cierre de la presentación: **tu postura y tu entorno de trabajo importan**. Muchas gracias por su atención."
