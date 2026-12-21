@@ -31,7 +31,7 @@ Plantea tu duda o problema, cualquiera de nosotros te responderá.
 - **:** Esta tarea no acepta entregas
 - **Estado de la calificación:** Calificado
 - **Última modificación:** viernes, 13 de noviembre de 2026, 14:35
-- **Archivos enviados:** grupo3cuadro.pdf 13 de noviembre de 2026, 14:35
+- **Archivos enviados:** Grupo 3 - Cuadro Lo que cambia (Entrega).pdf 13 de noviembre de 2026, 14:35
 - **Comentarios de la entrega:** ___picture___ ___name___ - ___time___ ___content___ Mostrar comentarios Comentarios ( 2 ) Comentario Guardar comentario | Cancelar
 - **Calificación:** 0,15 / 2,00
 - **Calificado sobre:** miércoles, 18 de noviembre de 2026, 14:04

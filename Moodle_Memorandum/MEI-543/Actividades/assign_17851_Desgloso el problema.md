@@ -43,7 +43,7 @@ https://offers.hubspot.es/diagrama-ishikawa
 - **:** Esta tarea no acepta entregas
 - **Estado de la calificación:** Calificado
 - **Última modificación:** martes, 3 de noviembre de 2026, 21:43
-- **Archivos enviados:** grupo3diagrama .jpg 3 de noviembre de 2026, 21:43
+- **Archivos enviados:** Grupo 3 - Diagrama Desgloso el problema (Entrega).jpg 3 de noviembre de 2026, 21:43
 - **Comentarios de la entrega:** ___picture___ ___name___ - ___time___ ___content___ Mostrar comentarios Comentarios ( 1 ) Comentario Guardar comentario | Cancelar
 - **Calificación:** 0,80 / 1,00
 - **Calificado sobre:** jueves, 12 de noviembre de 2026, 23:08

@@ -23,8 +23,8 @@
 
 ## Módulos / Foros de la Portada y Cartelera Virtual
 
-- [Foros de discusión](site_Foros_de_discusi_n_discussions.md) — `https://iutaplcvirtual.com/mod/forum/user.php?id=2303&mode=discussions`
-- [Mensajes en foros](site_Mensajes_en_foros_2303.md) — `https://iutaplcvirtual.com/mod/forum/user.php?id=2303`
+- [Foros de discusión](site_Foros_de_Discusion_Historial.md) — `https://iutaplcvirtual.com/mod/forum/user.php?id=2303&mode=discussions`
+- [Mensajes en foros](site_Mensajes_en_Foros_Eduardo_Gonzalez.md) — `https://iutaplcvirtual.com/mod/forum/user.php?id=2303`
 
 ## Enlaces Destacados del Sitio
 

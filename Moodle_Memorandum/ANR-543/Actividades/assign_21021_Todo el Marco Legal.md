@@ -17,7 +17,7 @@ Tu calificación final puedes ubicarla en la sección "Calificaciones" en la par
 Si tienes dudas ve corriendo al
 Taller Virtual
 Plantea tu duda o problema, cualquiera de nosotros te responderá.
-Todo el Marco Legal _descargable_.docx
+Todo el Marco Legal (Plantilla).docx
 5 de julio de 2026, 18:34
 
 ## Estado de Entrega

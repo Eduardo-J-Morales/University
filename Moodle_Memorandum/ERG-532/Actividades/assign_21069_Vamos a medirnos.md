@@ -21,7 +21,7 @@ Tu calificación final puedes ubicarla en la sección "Calificaciones" en la par
 Si tienes dudas ve corriendo al
 Taller Virtual
 Plantea tu duda o problema, cualquiera de nosotros te responderá.
-Vamos a medirnos _descargable_.docx
+Vamos a medirnos (Plantilla).docx
 5 de julio de 2026, 18:35
 
 ## Estado de Entrega

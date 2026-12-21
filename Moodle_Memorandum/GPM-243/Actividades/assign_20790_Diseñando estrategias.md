@@ -43,7 +43,7 @@ Plantea tu duda o problema, cualquiera de nosotros te responderá.
 - **:** Esta tarea no acepta entregas
 - **Estado de la calificación:** Calificado
 - **Última modificación:** sábado, 19 de diciembre de 2026, 05:46
-- **Archivos enviados:** grupo13diseño.docx 19 de diciembre de 2026, 05:46
+- **Archivos enviados:** Grupo 13 - Disenando Estrategias Ambientales (Entrega).docx 19 de diciembre de 2026, 05:46
 - **Comentarios de la entrega:** ___picture___ ___name___ - ___time___ ___content___ Mostrar comentarios Comentarios ( 0 ) Comentario Guardar comentario | Cancelar
 - **Calificación:** 3,60 / 4,00
 - **Calificado sobre:** sábado, 19 de diciembre de 2026, 19:37

@@ -207,9 +207,9 @@ vale, gracias profe
 
 [11:09] **Profesora Villaroel:** [Documento] CARTA POSTULACIÓN FORMA 2.3.2.1.2. descargable.docx
 
-[11:09] **Profesora Villaroel:** [Documento] CONTROL DE HORAS DE SERVICIO COMUNITARIO IUTA FORMA 2.3.2.2.1. _descargable.docx
+[11:09] **Profesora Villaroel:** [Documento] CONTROL DE HORAS DE SERVICIO COMUNITARIO IUTA FORMA 2.3.2.2.1.docx
 
-[11:09] **Profesora Villaroel:** [Documento] REGISTRO DE PROYECTO Y GRUPO FORMA 2.3.2.1.3. _descargable.docx
+[11:09] **Profesora Villaroel:** [Documento] REGISTRO DE PROYECTO Y GRUPO FORMA 2.3.2.1.3.docx
 
 [11:12] **Profesora Villaroel:** Buenos días, estos son los formatos que van a utilizar, la carta de postulación es individual, con el nombre de cada uno de ustedes, esa carta está forma por la Coordinadora Nieves Sosa.
 La hoja de registro, debe llenarse completa, titulo, nombre y apellido, nombre y datos del tutor comunitario, si trabajan solos, va un nombre, si es en equipo van los nombres de todos los integrantes.
@@ -401,7 +401,7 @@ Ese diagnóstico lo pudieron hacer con una entrevista guiada, por un cuestionari
 
 ## 9 de noviembre de 2026
 
-[12:10] **Profesora Villaroel:** [Documento] ProyectoServicioComunitarioPatricia.-comprimido-comprimido (1)_compressed (1) (1).pdf
+[12:10] **Profesora Villaroel:** [Documento] Ejemplo Proyecto Servicio Comunitario - Patricia (Hidrocarburos).pdf
 
 [12:10] **Profesora Villaroel:** Ejemplo de un modelo de hace dos cuatrimestres, simplemente para guiarse
 
@@ -413,7 +413,7 @@ Ese diagnóstico lo pudieron hacer con una entrevista guiada, por un cuestionari
 
 [12:07] __Profesora Villaroel añadió a +58 412-1858041__
 
-[12:07] **Profesora Villaroel:** [Documento] ProyectoServicioComunitarioPatricia.-comprimido-comprimido (1)_compressed (1) (1).pdf
+[12:07] **Profesora Villaroel:** [Documento] Ejemplo Proyecto Servicio Comunitario - Patricia (Hidrocarburos).pdf
 
 [12:07] **Profesora Villaroel:** [Documento] modelo de informe de servicio comunitario.docx
 

@@ -38,9 +38,9 @@ Plantea tu duda o problema, cualquiera de nosotros te responderá.
 - **:** Esta tarea no acepta entregas
 - **Estado de la calificación:** Calificado
 - **Última modificación:** viernes, 13 de noviembre de 2026, 14:06
-- **Archivos enviados:** grupo3capitulos.pdf 13 de noviembre de 2026, 14:06
+- **Archivos enviados:** Grupo 3 - Capitulos I y II (Entrega).pdf 13 de noviembre de 2026, 14:06
 - **Comentarios de la entrega:** ___picture___ ___name___ - ___time___ ___content___ Mostrar comentarios Comentarios ( 2 ) Comentario Guardar comentario | Cancelar
 - **Calificación:** 0,25 / 2,00
 - **Calificado sobre:** miércoles, 18 de noviembre de 2026, 07:59
 - **Calificado por:** ANDREÍNA RÍOS
-- **Anotar PDF:** EDUARDO JOSÉ GONZÁLEZ MORALES_64387_0.pdf 17 de noviembre de 2026, 23:17 Para realizar anotaciones en documentos PDF se requiere Javascript. Por favor, active el Javascript en su navegador para poder utilizar esta funcionalidad. Ver PDF anotado...
+- **Anotar PDF:** Capitulos I y II Revisado por Profesora (Izaje con Gruas - Eduardo Gonzalez).pdf 17 de noviembre de 2026, 23:17 Para realizar anotaciones en documentos PDF se requiere Javascript. Por favor, active el Javascript en su navegador para poder utilizar esta funcionalidad. Ver PDF anotado...

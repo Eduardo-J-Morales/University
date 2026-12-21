@@ -62,8 +62,8 @@
 - [Hay que Comprobar](Actividades/assign_21076_Hay que Comprobar.md) (assign)
 
 ## Recursos Descargados (`Recursos_Descargados/`)
-- `Factores Ambientales _descargable_.pdf` (ok:554350)
-- `Ambientes Inherentes _descargable_.pdf.pdf` (ok:927498)
+- `Factores Ambientales.pdf` (ok:554350)
+- `Ambientes Inherentes.pdf` (ok:927498)
 - `NORMAS AULAS VIRTUALES.pdf` (ok:323458)
 - `Ebook AntropometrÃ­a.pdf` (ok:3446953)
 - `PERFIL.pdf` (ok:349071)
@@ -72,10 +72,10 @@
 - `AÃADE IMAG.pdf` (ok:426048)
 - `EduardoGonzalezAntropometrÃ­a.jpg` (ok:261955)
 - `EduardoGonzalezmedidas.docx` (ok:84329)
-- `Vamos a medirnos _descargable_.docx` (ok:83361)
+- `Vamos a medirnos (Plantilla).docx` (ok:83361)
 - `EduardoGonzalezbiomecÃ¡nica.pdf` (ok:90503)
 - `EduardoGonzalezVideoBlog.docx` (ok:36810)
-- `Ambientes del puesto de trabajo_compressed.pdf` (ok:245351)
+- `Ambientes del Puesto de Trabajo.pdf` (ok:245351)
 - `MOVERTE.pdf` (ok:596507)
 
 ## Videos y Enlaces

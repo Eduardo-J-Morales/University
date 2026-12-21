@@ -35,6 +35,9 @@
 ## Auditoría Profunda de Actividades
 Cada carpeta de materia incluye `Actividades_Adjuntos_y_Links.md`, resultado del escaneo directo de **69 páginas de tareas, cuestionarios, glosarios y carpetas vinculadas** (verificando `introattachment`, archivos de retroalimentación, zips de carpetas y enlaces externos).
 
+## Registro de Renombrado
+- [RENAME_LOG.md](RENAME_LOG.md) — historial completo `Original → Nombre Descriptivo` de los 132 archivos renombrados y los enlaces actualizados.
+
 ## Qué contiene cada carpeta de materia
 - `RESUMEN.md`: calificaciones en vivo, retroalimentación docente e índice completo
 - `Anuncios_y_Foros/`: Cartelera Virtual, Taller Virtual, Cafetería Virtual, Despedida Virtual y foros de debate con respuestas completas

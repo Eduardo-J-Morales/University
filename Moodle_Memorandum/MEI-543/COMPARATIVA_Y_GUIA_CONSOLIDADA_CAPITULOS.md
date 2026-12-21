@@ -7,12 +7,12 @@ Esta guía **combina y conserva como válidas AMBAS fuentes oficiales** (sin sob
    - [book_17856_BLOQUE ACADÉMICO _3.md](Paginas_y_Libros/book_17856_BLOQUE%20ACADÉMICO%20_3.md) (6 capítulos: Capítulo III y Presentación Final)
    - [ANEXO 1 PORTADA.docx](Recursos_Descargados/ANEXO%201%20PORTADA.docx), [ANEXO 2 DESARROLLO DEL TRABAJO.docx](Recursos_Descargados/ANEXO%202%20DESARROLLO%20DEL%20TRABAJO.docx), [ANEXO 3 BIBLIOGRAFÍA.docx](Recursos_Descargados/ANEXO%203%20BIBLIOGRAFÍA.docx)
    - [ASPECTOS PARA LA PRESENTACIÓN DE TRABAJO ESCRITO.docx](Recursos_Descargados/ASPECTOS%20PARA%20LA%20PRESENTACIÓN%20DE%20TRABAJO%20ESCRITO.docx)
-   - [INFORMACIÓN EXTRA PARA RECORDAR_descargable_.pdf](Recursos_Descargados/INFORMACIÓN%20EXTRA%20PARA%20RECORDAR_descargable_.pdf)
+   - [INFORMACIÓN EXTRA PARA RECORDAR.pdf](Recursos_Descargados/INFORMACIÓN%20EXTRA%20PARA%20RECORDAR.pdf)
 2. **Fuente Extra del Desktop (WhatsApp — Ing. Andreína Ríos, 2026-12-20):**
-   - [CAPITULO I Metodologia (WhatsApp).md](WhatsApp_Extra/CAPITULO%20I%20Metodologia%20(WhatsApp).md) *(+ `.docx` original)*
-   - [CAPITULO II Metodologia (WhatsApp).md](WhatsApp_Extra/CAPITULO%20II%20Metodologia%20(WhatsApp).md) *(+ `.docx` original)*
-   - [LINEAMIENTOS PARA LA REDACCION DEL TRABAJO (WhatsApp).md](WhatsApp_Extra/LINEAMIENTOS%20PARA%20LA%20REDACCION%20DEL%20TRABAJO%20(WhatsApp).md) *(+ `.docx` original)*
-   - [MANUAL DE PROYECTO DE GRADO (WhatsApp).md](WhatsApp_Extra/MANUAL%20DE%20PROYECTO%20DE%20GRADO%20(WhatsApp).md) *(104,781 caracteres — + `.docx` original)*
+   - [CAPITULO I Metodologia (WhatsApp).md](WhatsApp_Extra/CAPITULO%20I%20Metodologia%20%28WhatsApp%29.md) *(+ `.docx` original)*
+   - [CAPITULO II Metodologia (WhatsApp).md](WhatsApp_Extra/CAPITULO%20II%20Metodologia%20%28WhatsApp%29.md) *(+ `.docx` original)*
+   - [LINEAMIENTOS PARA LA REDACCION DEL TRABAJO (WhatsApp).md](WhatsApp_Extra/LINEAMIENTOS%20PARA%20LA%20REDACCION%20DEL%20TRABAJO%20%28WhatsApp%29.md) *(+ `.docx` original)*
+   - [MANUAL DE PROYECTO DE GRADO (WhatsApp).md](WhatsApp_Extra/MANUAL%20DE%20PROYECTO%20DE%20GRADO%20%28WhatsApp%29.md) *(104,781 caracteres — + `.docx` original)*
    - [chat.md](WhatsApp_Extra/chat.md) *(historial del grupo de WhatsApp `Metodología virtual H.S.I 2026-3`)*
 
 ---

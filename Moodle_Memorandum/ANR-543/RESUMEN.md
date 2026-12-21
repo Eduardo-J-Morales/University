@@ -75,7 +75,7 @@
 - `eduardogonzalezteleco.docx` (ok:185823)
 - `Caso de la empresa TELECO SA.docx` (ok:15027)
 - `eduardogonzalezmarcolegal.docx` (ok:12003)
-- `Todo el Marco Legal _descargable_.docx` (ok:13188)
+- `Todo el Marco Legal (Plantilla).docx` (ok:13188)
 - `gonzalezriesgo.pdf` (ok:222401)
 - `MOVERTE.pdf` (ok:596507)
 

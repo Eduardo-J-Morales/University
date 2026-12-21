@@ -9,8 +9,8 @@
 ## Otros Enlaces Externos (25)
 - http://www.fmv-uba.org.ar/comunidad/toxicologia/panico/pagina03.htm
 - https://apps.apple.com/app/id633359593
-- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKKqCVxbSremSJjo3uOWd_KMcyxMomnWnrnvtsAgCHJKIyFC8FUOQwUTZp7Ezk9T5oOXwfThXB5zeV0G4s5IJKKqvFcfdkrE7U3VXgxMxXMqPyAd9So_vcnb_YN-kuSFrDL1RA1JnYpl85KL4QoT76E95sjRAYBCabOQp6o0UB8HXZKvCg0tM4e-n9RR4/s16000/TOX-443%20IMAG2_1.jpg
-- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpfZF7xRcGrST9rAu-e6ANByIj7WLhTL1IDlyd1RyorhHUv23UvYN1V5zBnhi1KemksXlRXoAkr2eU56f5Gi_mtakPgt09dE08E7hWV47vRtZdTUUrDIhUwYC2v_HRlAABltqipMh_T4L-OlDZCVZAQcV5Qxd-cytkpdtIewTz_u4bLiuycMbRoH-slQ/s16000/TOX-443%20IMAG2.jpg
+- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKKqCVxbSremSJjo3uOWd_KMcyxMomnWnrnvtsAgCHJKIyFC8FUOQwUTZp7Ezk9T5oOXwfThXB5zeV0G4s5IJKKqvFcfdkrE7U3VXgxMxXMqPyAd9So_vcnb_YN-kuSFrDL1RA1JnYpl85KL4QoT76E95sjRAYBCabOQp6o0UB8HXZKvCg0tM4e-n9RR4/s16000/TOX-443%20IMAG2_Diapositiva_01.jpg
+- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpfZF7xRcGrST9rAu-e6ANByIj7WLhTL1IDlyd1RyorhHUv23UvYN1V5zBnhi1KemksXlRXoAkr2eU56f5Gi_mtakPgt09dE08E7hWV47vRtZdTUUrDIhUwYC2v_HRlAABltqipMh_T4L-OlDZCVZAQcV5Qxd-cytkpdtIewTz_u4bLiuycMbRoH-slQ/s16000/TOX-443%20IMAGDiapositiva_02.jpg
 - https://cidclearning.com/portal/optimizar-el-peso-de-tu-archivo/
 - https://conecti.me
 - https://docs.google.com/spreadsheets/d/e/2PACX-1vSPa4R25jTIGoi5eYsNOeH6EbC02jnyVsi_EXjCrYSRxeskA3mXTLTIc_1Lp-O_ORcXy_ubCVl5Fi6U/pubhtml?gid=673827346&amp;single=true

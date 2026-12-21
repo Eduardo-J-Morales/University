@@ -35,7 +35,7 @@ Tu calificación final puedes ubicarla en la sección "Calificaciones" en la par
 Si tienes dudas ve corriendo al
 Taller Virtual
 Plantea tu duda o problema, cualquiera de nosotros te responderá.
-Juntos siempre _descargable_.docx
+Juntos siempre (Plantilla).docx
 14 de mayo de 2026, 13:19
 
 ## Estado de Entrega
@@ -43,7 +43,7 @@ Juntos siempre _descargable_.docx
 - **:** Esta tarea no acepta entregas
 - **Estado de la calificación:** Calificado
 - **Última modificación:** lunes, 5 de octubre de 2026, 16:53
-- **Archivos enviados:** grupo5cuadro.pdf 5 de octubre de 2026, 16:53
+- **Archivos enviados:** Grupo 5 - Cuadro Juntos siempre (Entrega).pdf 5 de octubre de 2026, 16:53
 - **Comentarios de la entrega:** ___picture___ ___name___ - ___time___ ___content___ Mostrar comentarios Comentarios ( 1 ) Comentario Guardar comentario | Cancelar
 - **Calificación:** 1,80 / 2,00
 - **Calificado sobre:** jueves, 5 de noviembre de 2026, 22:35

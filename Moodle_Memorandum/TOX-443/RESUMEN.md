@@ -43,7 +43,7 @@
 - [Presentación de la Asignatura](Paginas_y_Libros/book_21004_Presentación de la Asignatura.md) (book)
 - [Rúbrica de Evaluación](Paginas_y_Libros/page_21005_Rúbrica de Evaluación.md) (page)
 - [Guía de Inicio](Paginas_y_Libros/page_21006_Guía de Inicio.md) (page)
-- [BLOQUE ACADÉMICO 3 - Equipos de Protección y Seguridad -](Paginas_y_Libros/book_20993_BLOQUE ACADÉMICO 3 - Equipos de Protección y Segur.md) (book)
+- [BLOQUE ACADÉMICO 3 - Equipos de Protección y Seguridad -](Paginas_y_Libros/book_20993_BLOQUE ACADÉMICO 3 - Equipos de Protección y Seguridad.md) (book)
 
 ## Actividades (`Actividades/`)
 - [BLOQUE ACADÉMICO 1 - Toxicología y el organismo -](Actividades/glossary_20985_BLOQUE ACADÉMICO 1 - Toxicología y el organismo -.md) (glossary)

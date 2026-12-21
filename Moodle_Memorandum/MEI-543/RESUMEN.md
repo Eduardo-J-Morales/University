@@ -37,7 +37,7 @@
 - [Despedida Virtual](Anuncios_y_Foros/forum_17842_Despedida Virtual.md) — 0 temas, 0 mensajes
 - [Cafetería Virtual](Anuncios_y_Foros/forum_17839_Cafetería Virtual.md) — 4 temas, 4 mensajes
 - [Taller Virtual](Anuncios_y_Foros/forum_17838_Taller Virtual.md) — 20 temas, 20 mensajes
-- [Hablemos de...](Anuncios_y_Foros/forum_17847_Hablemos de.md) — 21 temas, 44 mensajes
+- [Hablemos de...](Anuncios_y_Foros/forum_17847_Hablemos de Investigacion.md) — 21 temas, 44 mensajes
 
 ## Páginas y Libros (`Paginas_y_Libros/`)
 - [BLOQUE ACADÉMICO _1](Paginas_y_Libros/book_17845_BLOQUE ACADÉMICO _1.md) (book)
@@ -70,18 +70,18 @@
 - `AÃADE IMAG.pdf` (ok:426048)
 - `EDITOR DE TEXTO.pdf` (ok:98498)
 - `Carta de postulaciÃ³n Luis Rengel.pdf` (ok:283525)
-- `SIMON MARIN (2).pdf` (ok:44371)
+- `Carta de Postulacion - Simon Marin.pdf` (ok:44371)
 - `Yohannimar GonzÃ¡lez .pdf` (ok:155782)
 - `carta postulaciÃ³n _compressed.pdf` (ok:143083)
-- `DOC-20261119-WA0083_compressed.pdf` (ok:143083)
+- `Carta de Postulacion (Comprimida WA 2026-11-19).pdf` (ok:143083)
 - `CARTA DE POSTULACION METODOLOGIA.pdf` (ok:497194)
 - `Carta de postulaciÃ³n .pdf` (ok:185487)
-- `grupo5cuadro.pdf` (ok:278657)
-- `Juntos siempre _descargable_.docx` (ok:14149)
-- `grupo3diagrama .jpg` (ok:314606)
-- `grupo3capitulos.pdf` (ok:250461)
+- `Grupo 5 - Cuadro Juntos siempre (Entrega).pdf` (ok:278657)
+- `Juntos siempre (Plantilla).docx` (ok:14149)
+- `Grupo 3 - Diagrama Desgloso el problema (Entrega).jpg` (ok:314606)
+- `Grupo 3 - Capitulos I y II (Entrega).pdf` (ok:250461)
 - `EDUARDO JOSÃ GONZÃLEZ MORALES_64387_0.pdf` (ok:485820)
-- `grupo3cuadro.pdf` (ok:33894)
+- `Grupo 3 - Cuadro Lo que cambia (Entrega).pdf` (ok:33894)
 - `MOVERTE.pdf` (ok:596507)
 - `ASPECTOS PARA LA PRESENTACIÃN DE TRABAJO ESCRITO.docx` (ok:57792)
 - `PORTADA.docx` (ok:88633)
