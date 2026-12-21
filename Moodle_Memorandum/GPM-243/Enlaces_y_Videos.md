@@ -1,0 +1,79 @@
+# Videos y Enlaces Externos — GPM-243 (Gestión y Protección Ambiental M2 Bello)
+
+## Videos (23)
+- https://www.youtube.com/embed/9N134jd-F3A
+- https://www.youtube.com/embed/9N134jd-F3A?rel=0&wmode=transparent
+- https://www.youtube.com/embed/PIzd_ZA0L5Q
+- https://youtu.be/-aBYdkVkURI
+- https://youtu.be/3ORsUGVNxGs
+- https://youtu.be/CLq6tykbIrk
+- https://youtu.be/CLq6tykbIrk?si=Dy6PQww3I_1lqHP9
+- https://youtu.be/E_tmzv10U0U
+- https://youtu.be/E_tmzv10U0U?si=PoLO0rxhXor3l9hp
+- https://youtu.be/NsU4hn8zTUA
+- https://youtu.be/NsU4hn8zTUA?si=uuZ4ZrxUxPWSbcSw
+- https://youtu.be/Oy6vHI_jv30
+- https://youtu.be/ZuzdHdbUJVQ
+- https://youtu.be/ZuzdHdbUJVQ?si=pXzuAywF9C0aQ6Pf
+- https://youtu.be/d1rLdtbBh0U
+- https://youtu.be/d1rLdtbBh0U?si=Uqp3Q2BgIoI-oFXe
+- https://youtu.be/hgxhA8oHpdA
+- https://youtu.be/hgxhA8oHpdA?si=xEP91nqRIjeD6xfY
+- https://youtu.be/iI7kaLIZQQg
+- https://youtu.be/oLt-FGy4R2E
+- https://youtu.be/oLt-FGy4R2E?si=zKtdhQ4CgHLWWiPT
+- https://youtu.be/vx2u5uUu3DE
+- https://youtu.be/vx2u5uUu3DE?si=WwB8FL3cwh-glKK6
+
+## Otros Enlaces Externos (47)
+- http://www.arkiplus.com
+- https://apps.apple.com/app/id633359593
+- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXB74nCRBeLm4sHI_JCcB1i5sOv5rQKzxT1_QAf3kveQrhXZMKv6jgZNtgcETx_mshVl641uBjvIyngpuK8vGH1Fq9FjVzGAXIhVVhbogSFN76ZDueNVLwZ_rzEq1BHFNkswHn_0pTVdjqSVZ8lGugYDoyJF1sdWLekSh30ZXjbNGSzatH3GZVR-85/s1023/6imag%20B2.jpg
+- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhn8I9byzO40dwQNC1fH2slpX9V7FlrryO7SnqNBI_oDj1fdjwilTEPxe44-cpyC2BOhavfeLSjOxz_AB2ATOIFKbQuACGH6hfJy5V9eRKvIaDEZP9deLR3SmWKqWHqkCwc9msxJ0Q9Hza-Gxg99dzg-zLyvYFtxxznuiEj6_awfYD-Rxedi4V_w4JP/s891/4imag%20B2.JPG
+- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJ9-Ex5D4Wxbz47qFrSyR9MJ-1V6Tj_nZM2lrwjarBevVvViHyPNAZ-Nc74DWs3S5AgSNW8KuyPUmH5PfzdzPcJRlcUS1F03h9KCKpfebaEmhUtGAJc8pAsoUZNkNQHLMHXxvKU-4SNqmLqXOZYHkvBiYZzPNHmoQwcVykOAgyZ0lmpxWvth_NGJc/s639/1imag%20B2.jpg
+- https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3Cxdh88N6piUwQBjgd6VIAIw_oqo1RqsOrGxbiEqIz4DjtAZt3sIcojIHFol-uatw4YP8J1Yd46bZDAzMLXJntS4EpnQeK0l_-v1q6J8zYACxvHdXvHQKTvXF4g36_BRoHE2l7Be23m15yDwgNpHGa1HWRiYbOCYv9XHQYeEEFdBItPQIhW2Nrj8U/s1200/2imag%20B2.jpg
+- https://compressjpeg.com/es/
+- https://concepto.de/crecimiento-poblacional/
+- https://concepto.de/densidad-de-poblacion/
+- https://concepto.de/erosion/
+- https://concepto.de/evolucion-del-hombre/
+- https://concepto.de/natalidad/
+- https://conecti.me
+- https://drive.google.com/file/d/1oo6NtPoqYdVOgHKNZmv8i7hu-H7FFTlp/view?usp=sharing
+- https://drive.google.com/file/d/1yxKUfejQIjZJ7ea0O4fXabi2yNkyol6p/view?usp=drivesdk
+- https://ebooks-inflibnet-ac-in.translate.goog/antp06/chapter/ecology-and-ecosystem/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc
+- https://ecologiaverde.elperiodico.com/flujo-de-energia-en-los-ecosistemas-que-es-caracteristicas-y-ejemplos-6300.html
+- https://es.khanacademy.org/
+- https://es.khanacademy.org/science/biology/ecology/intro-to-ecosystems/a/energy-flow-and-primary-productivity
+- https://es.khanacademy.org/science/biology/ecology/intro-to-ecosystems/a/energy-flow-primary-productivity
+- https://es.khanacademy.org/science/hs-biology/x4c673362230887ef:matter-and-energy-in-ecosystems/x4c673362230887ef:flow-of-energy-and-cycling-of-matter-in-ecosystems/a/flow-of-energy-and-cycling-of-matter-in-ecosystems
+- https://es.venngage.com/blog/linea-de-tiempo-diseno-ejemplos/
+- https://espanol.libretexts.org/Bookshelves/Biologia/Biologia_introductoria_y_general/Libro%3A_Biologia_General_%28OpenStax%29/8%3A_Ecologia/46%3A_Ecosistemas/46.2%3A_Flujo_de_Energ%C3%ADa_a_trav%C3%A9s_de_Ecosistemas
+- https://human-evolution.blog/human-biology/5-genetica-de-poblaciones-humanas/
+- https://institutonacional.cl/wp-content/uploads/2019/06/8%C2%B0-Tecnolog%C3%ADa-Revolucion-industrial..pdf
+- https://issuu.com/seagrantpr/docs/dinamicas2_mayo-10/s/11310699#:~:text=La%20distribuci%C3%B3n%20por%20edad%20y,y%20requieren%20de%20diferentes%20servicios.
+- https://iuta.terna.net/
+- https://leansolutions.co/academy/lean-manufacturing/7-desperdicios-lean/
+- https://lumen.uv.mx/resources/files/documents/2024/2/1/9842/2c4db9f8-98bb-4444-b0db-473c7012c3a1.pdf
+- https://moodle.com
+- https://nodo.ugto.mx/wp-content/uploads/2018/07/bloque6.pdf
+- https://play.google.com/store/apps/details?id=com.moodle.moodlemobile
+- https://share.google/NgtuwCf1VjyoQFN1u
+- https://wa.link/3z4b2x
+- https://www.bbva.com/es/sostenibilidad/tecnologias-que-ayudan-y-ayudaran-a-combatir-el-cambio-climatico/
+- https://www.biodiversidad.gob.mx
+- https://www.biodiversidad.gob.mx/
+- https://www.caracteristicas.co/revolucion-neolitica/
+- https://www.crehana.com/blog/diseno-grafico/como-hacer-esquema-creativo/
+- https://www.eird.org/fulltext/ABCDesastres/teoria/huracan.htm
+- https://www.eird.org/fulltext/ABCDesastres/teoria/inundacion.htm
+- https://www.eird.org/fulltext/ABCDesastres/teoria/terremoto.htm
+- https://www.galileo.edu/fabiq/historias-de-exito/sostenibilidad-ambiental-el-equilibrio-entre-el-ser-humano-y-la-naturaleza/?utm_source=chatgpt.com
+- https://www.google.com/url?sa=i&source=web&rct=j&url=https://es.khanacademy.org/science/hs-biology/x4c673362230887ef:matter-and-energy-in-ecosystems/x4c673362230887ef:flow-of-energy-and-cycling-of-matter-in-ecosystems/a/flow-of-energy-and-cycling-of-matter-in-ecosystems&ved=2ahUKEwia_sf9v7eYAxVtlu4BHWeCIcoQy_kOegoIAggACAAIDRAG&opi=89978449&cd&psig=AOvVaw3H09iVSSRnSeun0HNH6OJe&ust=1796396336898000
+- https://www.lucidchart.com/pages/es/como-crear-un-mapa-conceptual
+- https://www.manosunidas.org/observatorio/cambio-climatico/calentamiento-global
+- https://www.wikibiologia.net/ecosistemas-y-biodiversidad-interacciones-factores-clave-y-amenazas-actuales/
+
+### Videos (agregados desde Libros)
+- https://youtu.be/Zk51uvwBBWU
+- https://youtu.be/r8nHQM8r544
