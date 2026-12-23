@@ -22,6 +22,8 @@
 - [notificaciones_completas.md](Sitio_General/notificaciones_completas.md) — últimas 50 notificaciones de Moodle
 - [ALL_VIDEO_LINKS.md](ALL_VIDEO_LINKS.md) — todos los videos del semestre en un solo lugar (128 enlaces)
 - [MOODLE_LIVE_REPORT.md](../MOODLE_LIVE_REPORT.md) — reporte consolidado de calificaciones, entregas y anuncios
+- [CHANGELOG_2026-12-22.md](CHANGELOG_2026-12-22.md) — novedades detectadas en Moodle el **22 dic. 2026** (notas de `ERG-532` + cierre de `TOX-443`)
+- [GUIA_RETOMA_MEI_Y_SEC.md](GUIA_RETOMA_MEI_Y_SEC.md) — manual práctico y memorándum personal para retomar `MEI-543` y `SEC-500`
 
 ## Extras Agregados desde el Desktop y Descargas (WhatsApp)
 - **MEI-543:** [COMPARATIVA_Y_GUIA_CONSOLIDADA_CAPITULOS.md](MEI-543/COMPARATIVA_Y_GUIA_CONSOLIDADA_CAPITULOS.md) — guía consolidada que une **ambas** versiones (Moodle + WhatsApp/Desktop) para Capítulos I, II y III

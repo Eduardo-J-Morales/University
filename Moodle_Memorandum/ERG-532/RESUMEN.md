@@ -11,6 +11,8 @@
 
 ## Calificaciones y Retroalimentación
 
+*Actualizado desde Moodle el 2026-12-22.*
+
 | Actividad / Ítem | Calificación | Rango | % | Retroalimentación |
 | :--- | :---: | :---: | :---: | :--- |
 | Ergonomía M2 | - | - | - |  |
@@ -18,21 +20,21 @@
 | Tarea ¿Quién soy? | - | – | - |  |
 | Cuestionario ¿Sabes de iconos? | - | 0–0 | - |  |
 | BLOQUE ACADÉMICO _1 | - | - | - |  |
-| Tarea Identifiquen lo básico | - | 0–1 | - |  |
+| Tarea Identifiquen lo básico | 1,00 | 0–1 | 100,00 % |  |
 | Tarea Presentemos los principios | 2,00 | 0–2 | 100,00 % | Hola, Eduardo. Muy buen trabajo. Cumples con las instrucciones: narración clara y desarrollo completo de los principios de espacio/medios, ambiente y procesos de trabajo. |
 | Ítem manual Interactuando | 1,00 | 0–1 | 100,00 % |  |
-| Cálculo total Total BLOQUE ACADÉMICO _1 | 3,00 | 0–3 | 100,00 % |  |
+| Cálculo total Total BLOQUE ACADÉMICO _1 | 4,00 | 0–4 | 100,00 % |  |
 | BLOQUE ACADÉMICO _2 | - | - | - |  |
-| Tarea Empleando los conceptos | - | 0–1 | - |  |
+| Tarea Empleando los conceptos | 1,00 | 0–1 | 100,00 % |  |
 | Tarea Vamos a medirnos | 2,00 | 0–2 | 100,00 % | Entrega realizada correctamente con base en el registro antropométrico y su aplicación al puesto. |
 | Tarea Observando y mejorando | 2,00 | 0–2 | 100,00 % |  |
-| Cálculo total Total BLOQUE ACADÉMICO _2 | 4,00 | 0–4 | 100,00 % |  |
+| Cálculo total Total BLOQUE ACADÉMICO _2 | 5,00 | 0–5 | 100,00 % |  |
 | BLOQUE ACADÉMICO _3 | - | - | - |  |
-| Tarea Seamos Vloggers | - | 0–4 | - |  |
+| Tarea Seamos Vloggers | 4,00 | 0–4 | 100,00 % |  |
 | Tarea Hay que Comprobar | - | 0–4 | - |  |
-| Ítem manual Debatiendo | - | 0–3 | - |  |
-| Cálculo total Total BLOQUE ACADÉMICO _3 | - | 0–11 | - |  |
-| Cálculo total Total del curso | 7,00 | 0–7 | 100,00 % |  |
+| Ítem manual Debatiendo | 2,00 | 0–3 | 66,67 % |  |
+| Cálculo total Total BLOQUE ACADÉMICO _3 | 6,00 | 0–7 | 85,71 % |  |
+| Cálculo total Total del curso | 14,74 | 0–16 | 92,14 % |  |
 
 ## Foros y Debates (`Anuncios_y_Foros/`)
 - [Cafetería Virtual](Anuncios_y_Foros/forum_21057_Cafetería Virtual.md) — 1 temas, 1 mensajes

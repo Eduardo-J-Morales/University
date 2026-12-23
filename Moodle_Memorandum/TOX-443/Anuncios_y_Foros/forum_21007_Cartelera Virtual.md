@@ -1,6 +1,6 @@
 # Foro: Cartelera Virtual
 URL: https://iutaplcvirtual.com/mod/forum/view.php?id=21007
-Total discusiones: 7
+Total discusiones: 8
 
 ## Descripción / Instrucciones del Foro
 FORO INFORMATIVO
@@ -135,3 +135,20 @@ y allí estaremos todos los miembros de esta comunidad del aprendizaje, dispuest
 > Isneidy Contreras
 > ✌
 > .
+
+
+---
+
+*Actualizado el 2026-12-22 — nuevas publicaciones:*
+
+## ¡Hasta pronto! Cierre de un gran semestre 🎓✨
+*URL: https://iutaplcvirtual.com/mod/forum/discuss.php?d=28973*
+
+**ISNEIDY CONTRERAS** (lunes, 21 de diciembre de 2026, 08:47):
+
+> Estimados estudiantes:
+> Hemos llegado al final de este semestre y quiero tomarme un momento para agradecerles por su esfuerzo, su participación y su compromiso a lo largo de este camino.
+> Sé que hubo días intensos, entregas ajustadas, nervios antes de las evaluaciones y mucho contenido por procesar. Pero también sé que demostraron responsabilidad, curiosidad y, sobre todo, ganas de aprender.
+> Como futuros profesionales lo que aprendieron aquí no es solo teoría: es una herramienta para proteger vidas y tomar mejores decisiones. Estoy segura de que llevarán todo esto con ustedes mucho más allá del aula.
+> Les deseo un merecido descanso, tiempo para compartir con sus familias y energías renovadas para lo que venga. Recuerden que el aprendizaje no se detiene: sigan curiosos, sigan preguntando, sigan creciendo.
+> ¡Felices vacaciones y muchos éxitos en su camino profesional!
