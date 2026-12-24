@@ -11,6 +11,8 @@
 
 ## Calificaciones y Retroalimentación
 
+*Actualizado desde Moodle el 2026-12-23.*
+
 | Actividad / Ítem | Calificación | Rango | % | Retroalimentación |
 | :--- | :---: | :---: | :---: | :--- |
 | Metodología de la Investigación M1,2 | - | - | - |  |
@@ -27,10 +29,10 @@
 | Cálculo total Total Bloque Académico_2 | - | 0–5 | - |  |
 | Bloque Académico_3 | - | - | - |  |
 | Tarea Desarrollo capítulo III | 0,00 | 0–3 | 0,00 % |  |
-| Tarea Aplico correctamente | - | 0–4 | - |  |
-| Tarea ¡Mi presentación! | - | 0–4 | - |  |
-| Cálculo total Total Bloque Académico_3 | - | 0–3 | - |  |
-| Cálculo total Total del curso | - | 0–12 | - |  |
+| Tarea Aplico correctamente | 0,00 | 0–4 | 0,00 % |  |
+| Tarea ¡Mi presentación! | 0,00 | 0–4 | 0,00 % |  |
+| Cálculo total Total Bloque Académico_3 | - | 0–11 | - |  |
+| Cálculo total Total del curso | - | 0–20 | - |  |
 
 ## Foros y Debates (`Anuncios_y_Foros/`)
 - [Cartelera Virtual](Anuncios_y_Foros/forum_17837_Cartelera Virtual.md) — 16 temas, 16 mensajes

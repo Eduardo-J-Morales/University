@@ -23,6 +23,7 @@
 - [ALL_VIDEO_LINKS.md](ALL_VIDEO_LINKS.md) — todos los videos del semestre en un solo lugar (128 enlaces)
 - [MOODLE_LIVE_REPORT.md](../MOODLE_LIVE_REPORT.md) — reporte consolidado de calificaciones, entregas y anuncios
 - [CHANGELOG_2026-12-22.md](CHANGELOG_2026-12-22.md) — novedades detectadas en Moodle el **22 dic. 2026** (notas de `ERG-532` + cierre de `TOX-443`)
+- [CHANGELOG_2026-12-23.md](CHANGELOG_2026-12-23.md) — novedades detectadas en Moodle el **23 dic. 2026** (`MEI-543` Bloque 3 calificado)
 - [GUIA_RETOMA_MEI_Y_SEC.md](GUIA_RETOMA_MEI_Y_SEC.md) — manual práctico y memorándum personal para retomar `MEI-543` y `SEC-500`
 
 ## Extras Agregados desde el Desktop y Descargas (WhatsApp)

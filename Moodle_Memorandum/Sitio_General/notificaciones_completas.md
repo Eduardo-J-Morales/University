@@ -1,6 +1,94 @@
 # Notificaciones de Moodle (Últimas 50)
 
-## MEI-543-3: BUENAS TARDES — *hace 4 horas 46 minutos*
+*Actualizado el 2026-12-23.*
+
+## ANDREÍNA RÍOS ha hecho un comentario en la tarea ¡Mi presentación! — *hace 19 horas 42 minutos*
+MEI-543-3
+->
+Tarea
+->
+¡Mi presentación!
+ANDREÍNA RÍOS ha aportado alguna retroalimentación en su entrega de la tarea '
+¡Mi presentación!
+'
+Puede verla añadida
+a su entrega
+.
+
+## ANDREÍNA RÍOS ha hecho un comentario en la tarea Aplico correctamente — *hace 20 horas 29 minutos*
+MEI-543-3
+->
+Tarea
+->
+Aplico correctamente
+ANDREÍNA RÍOS ha aportado alguna retroalimentación en su entrega de la tarea '
+Aplico correctamente
+'
+Puede verla añadida
+a su entrega
+.
+
+## LUIS GAETANO ha hecho un comentario en la tarea Empleando los conceptos — *hace 1 día 4 horas*
+ERG-532
+->
+Tarea
+->
+Empleando los conceptos
+LUIS GAETANO ha aportado alguna retroalimentación en su entrega de la tarea '
+Empleando los conceptos
+'
+Puede verla añadida
+a su entrega
+.
+
+## LUIS GAETANO ha hecho un comentario en la tarea Identifiquen lo básico — *hace 1 día 4 horas*
+ERG-532
+->
+Tarea
+->
+Identifiquen lo básico
+LUIS GAETANO ha aportado alguna retroalimentación en su entrega de la tarea '
+Identifiquen lo básico
+'
+Puede verla añadida
+a su entrega
+.
+
+## LUIS GAETANO ha hecho un comentario en la tarea Seamos Vloggers — *hace 1 día 4 horas*
+ERG-532
+->
+Tarea
+->
+Seamos Vloggers
+LUIS GAETANO ha aportado alguna retroalimentación en su entrega de la tarea '
+Seamos Vloggers
+'
+Puede verla añadida
+a su entrega
+.
+
+## TOX-443: ¡Hasta pronto! Cierre de un gran semestre 🎓✨ — *hace 2 días 12 horas*
+TOX-443
+»
+Foros
+»
+Cartelera Virtual
+»
+¡Hasta pronto! Cierre de un gran semestre 🎓✨
+¡Hasta pronto! Cierre de un gran semestre 🎓✨
+de
+ISNEIDY CONTRERAS
+- lunes, 21 de diciembre de 2026, 08:47
+Estimados estudiantes:
+Hemos llegado al final de este semestre y quiero tomarme un momento para agradecerles por su esfuerzo, su participación y su compromiso a lo largo de este camino.
+Sé que hubo días intensos, entregas ajustadas, nervios antes de las evaluaciones y mucho contenido por procesar. Pero también sé que demostraron responsabilidad, curiosidad y, sobre todo, ganas de aprender.
+Como futuros profesionales lo que aprendieron aquí no es solo teoría: es una herramienta para proteger vidas y tomar mejores decisiones. Estoy segura de que llevarán todo esto con ustedes mucho más allá del aula.
+Les deseo un merecido descanso, tiempo para compartir con sus familias y energías renovadas para lo que venga. Recuerden que el aprendizaje no se detiene: sigan curiosos, sigan preguntando, sigan creciendo.
+¡Felices vacaciones y muchos éxitos en su camino profesional!
+Ver el mensaje en su contexto
+Cambie sus preferencias de resumen del foro
+
+## MEI-543-3: BUENAS TARDES — *hace 3 días 8 horas*
 MEI-543-3
 »
 Foros
@@ -17,7 +105,7 @@ ESTOY EN PROCESO DE CORRECCIÓN DE SUS ACTIVIDADES, PIDO DISCULPAS PORQUE AUN ES
 Ver el mensaje en su contexto
 Cambie sus preferencias de resumen del foro
 
-## ROSSANA OTERO ha hecho un comentario en la tarea Vamos a diseñar — *hace 8 horas 36 minutos*
+## ROSSANA OTERO ha hecho un comentario en la tarea Vamos a diseñar — *hace 3 días 11 horas*
 ANR-543
 ->
 Tarea
@@ -30,7 +118,7 @@ Puede verla añadida
 a su entrega
 .
 
-## ROSSANA OTERO ha hecho un comentario en la tarea Escribiendo una opinión — *hace 8 horas 51 minutos*
+## ROSSANA OTERO ha hecho un comentario en la tarea Escribiendo una opinión — *hace 3 días 12 horas*
 ANR-543
 ->
 Tarea
@@ -43,7 +131,7 @@ Puede verla añadida
 a su entrega
 .
 
-## ROSSANA OTERO ha hecho un comentario en la tarea Escuchemos — *hace 9 horas 10 minutos*
+## ROSSANA OTERO ha hecho un comentario en la tarea Escuchemos — *hace 3 días 12 horas*
 ANR-543
 ->
 Tarea
@@ -56,7 +144,7 @@ Puede verla añadida
 a su entrega
 .
 
-## ISNEIDY CONTRERAS ha hecho un comentario en la tarea El cierre — *hace 20 horas 15 minutos*
+## ISNEIDY CONTRERAS ha hecho un comentario en la tarea El cierre — *hace 3 días 23 horas*
 TOX-443
 ->
 Tarea
@@ -69,7 +157,7 @@ Puede verla añadida
 a su entrega
 .
 
-## ISNEIDY CONTRERAS ha hecho un comentario en la tarea Manos a la obra — *hace 20 horas 29 minutos*
+## ISNEIDY CONTRERAS ha hecho un comentario en la tarea Manos a la obra — *hace 3 días 23 horas*
 TOX-443
 ->
 Tarea
@@ -82,7 +170,7 @@ Puede verla añadida
 a su entrega
 .
 
-## ISNEIDY CONTRERAS ha hecho un comentario en la tarea Nos toca... — *hace 20 horas 49 minutos*
+## ISNEIDY CONTRERAS ha hecho un comentario en la tarea Nos toca... — *hace 4 días*
 TOX-443
 ->
 Tarea
@@ -95,7 +183,7 @@ Puede verla añadida
 a su entrega
 .
 
-## JOSÉ HUMBERTO BELLO ha hecho un comentario en la tarea Diseñando estrategias — *hace 22 horas 43 minutos*
+## JOSÉ HUMBERTO BELLO ha hecho un comentario en la tarea Diseñando estrategias — *hace 4 días 2 horas*
 7-GPM-243_1
 ->
 Tarea
@@ -108,7 +196,7 @@ Puede verla añadida
 a su entrega
 .
 
-## Usted ha realizado su entrega en la tarea Diseñando estrategias — *hace 1 día 12 horas*
+## Usted ha realizado su entrega en la tarea Diseñando estrategias — *hace 4 días 15 horas*
 7-GPM-243_1
 ->
 Tarea
@@ -121,7 +209,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Vamos a diseñar — *hace 1 día 19 horas*
+## Usted ha realizado su entrega en la tarea Vamos a diseñar — *hace 4 días 22 horas*
 ANR-543
 ->
 Tarea
@@ -134,7 +222,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Escribiendo una opinión — *hace 1 día 20 horas*
+## Usted ha realizado su entrega en la tarea Escribiendo una opinión — *hace 4 días 23 horas*
 ANR-543
 ->
 Tarea
@@ -147,7 +235,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Escuchemos — *hace 1 día 21 horas*
+## Usted ha realizado su entrega en la tarea Escuchemos — *hace 5 días 1 hora*
 ANR-543
 ->
 Tarea
@@ -160,7 +248,7 @@ Puede ver el estado de su
 entrega
 .
 
-## 7-GPM-243_1: DÍA DE CIERRE — *hace 2 días 10 horas*
+## 7-GPM-243_1: DÍA DE CIERRE — *hace 5 días 13 horas*
 7-GPM-243_1
 »
 Foros
@@ -179,7 +267,7 @@ MUCHO ÉXITO
 Ver el mensaje en su contexto
 Cambie sus preferencias de resumen del foro
 
-## Usted ha realizado su entrega en la tarea El cierre — *hace 2 días 16 horas*
+## Usted ha realizado su entrega en la tarea El cierre — *hace 5 días 19 horas*
 TOX-443
 ->
 Tarea
@@ -192,7 +280,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Manos a la obra — *hace 2 días 18 horas*
+## Usted ha realizado su entrega en la tarea Manos a la obra — *hace 5 días 22 horas*
 TOX-443
 ->
 Tarea
@@ -205,7 +293,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Manos a la obra — *hace 2 días 18 horas*
+## Usted ha realizado su entrega en la tarea Manos a la obra — *hace 5 días 22 horas*
 TOX-443
 ->
 Tarea
@@ -218,7 +306,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Nos toca... — *hace 2 días 18 horas*
+## Usted ha realizado su entrega en la tarea Nos toca... — *hace 5 días 22 horas*
 TOX-443
 ->
 Tarea
@@ -231,7 +319,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Nos toca... — *hace 2 días 20 horas*
+## Usted ha realizado su entrega en la tarea Nos toca... — *hace 5 días 23 horas*
 TOX-443
 ->
 Tarea
@@ -244,83 +332,7 @@ Puede ver el estado de su
 entrega
 .
 
-## ERG-532: extensión de entrega — *hace 4 días 18 horas*
-ERG-532
-»
-Foros
-»
-Cartelera Virtual
-»
-extensión de entrega
-extensión de entrega
-de
-LUIS GAETANO
-- martes, 15 de diciembre de 2026, 22:54
-Buenas noches chicos, por dificultad de entrega de alumnos, se extiende el plazo de entrega de actividades del bloque 3, hasta las 6 Pm del día miércoles 16/12/2026.
-Ver el mensaje en su contexto
-Cambie sus preferencias de resumen del foro
-
-## ROSSANA OTERO ha hecho un comentario en la tarea La ejecución — *hace 5 días*
-ANR-543
-->
-Tarea
-->
-La ejecución
-ROSSANA OTERO ha aportado alguna retroalimentación en su entrega de la tarea '
-La ejecución
-'
-Puede verla añadida
-a su entrega
-.
-
-## JENIFER VILLARROEL ha hecho un comentario en la tarea Llegamos a la meta — *hace 5 días 7 horas*
-SEC-500-3
-->
-Tarea
-->
-Llegamos a la meta
-JENIFER VILLARROEL ha aportado alguna retroalimentación en su entrega de la tarea '
-Llegamos a la meta
-'
-Puede verla añadida
-a su entrega
-.
-
-## Usted ha realizado su entrega en la tarea Seamos Vloggers — *hace 5 días 17 horas*
-ERG-532
-->
-Tarea
-->
-Seamos Vloggers
-Usted ha realizado una entrega en la tarea para '
-Seamos Vloggers
-'.
-Puede ver el estado de su
-entrega
-.
-
-## ERG-532: Re: Ambientes Inherentes al Puesto de Trabajo — *hace 5 días 19 horas*
-ERG-532
-»
-Foros
-»
-Debatiendo
-»
-Ambientes Inherentes al Puesto de Trabajo
-Re: Ambientes Inherentes al Puesto de Trabajo
-de
-LUIS MANUEL RENGEL
-- lunes, 14 de diciembre de 2026, 21:54
-Estoy de acuerdo con tu opinión, ya que muchas veces se piensa que mejorar el ambiente laboral consiste solamente en corregir los problemas cuando aparecen, pero lo más importante es prevenirlos y mantener buenas condiciones de trabajo. También considero fundamental escuchar a los trabajadores, porque son quienes conocen las dificultades que se presentan diariamente en sus puestos. De esta manera se puede lograr un ambiente más agradable, seguro y donde todos puedan desempeñar sus funciones de la mejor manera.
-Mostrar mensaje anterior
-|
-Responder
-Ver el mensaje en su contexto
-Dar de baja mi suscripción a este foro
-Dar de baja mi suscripción a esta discusión
-Cambie sus preferencias de resumen del foro
-
-## TOX-443: ¡¡Recordatorio Bloque 03!! — *hace 5 días 21 horas*
+## TOX-443: ¡¡Recordatorio Bloque 03!! — *hace 9 días 1 hora*
 TOX-443
 »
 Foros
@@ -338,145 +350,7 @@ Los que aún están pendientes por entregas o que hayan tenido algún comentario
 Ver el mensaje en su contexto
 Cambie sus preferencias de resumen del foro
 
-## MEI-543-3: BUENAS NOCHES — *hace 6 días 20 horas*
-MEI-543-3
-»
-Foros
-»
-Cartelera Virtual
-»
-BUENAS NOCHES
-BUENAS NOCHES
-de
-ANDREÍNA RÍOS
-- domingo, 13 de diciembre de 2026, 21:34
-Feliz y bendecida noche para todos, es pero se encuentren muy bien.
-Ya esta corregida la actividad 1 del bloque 3, tienen hasta el martes 15 para enviar las actividades 2 y 3 del referido bloque.
-La actividad 1 ya esta bloqueada.
-Por favor se le dará la oportunidad hasta el día martes, de allí no mas.
-En esta semana culmina este período academico, y hay que subir las notas al sistemma correspondiente.
-NO HAY PRORROGA PARA LAS ENTREGAS
-Ver el mensaje en su contexto
-Cambie sus preferencias de resumen del foro
-
-## ANDREÍNA RÍOS ha hecho un comentario en la tarea Desarrollo capítulo III — *hace 6 días 21 horas*
-MEI-543-3
-->
-Tarea
-->
-Desarrollo capítulo III
-ANDREÍNA RÍOS ha aportado alguna retroalimentación en su entrega de la tarea '
-Desarrollo capítulo III
-'
-Puede verla añadida
-a su entrega
-.
-
-## 7-GPM-243_1: SEMANA FINAL — *hace 7 días 7 horas*
-7-GPM-243_1
-»
-Foros
-»
-Cartelera Virtual
-»
-SEMANA FINAL
-SEMANA FINAL
-de
-JOSÉ HUMBERTO BELLO
-- domingo, 13 de diciembre de 2026, 10:17
-FELIZ Y BENDECIDO DOMINGO, APRECIADOS GESTORES AMBIENTALES
-NUESTRO PERIODO ACADÉMICO ESTÁ LLEGANDO A SU FINAL
-NOS QUEDAN SOLO 6 DÍAS PARA ALCANZAR LA META
-DESDE HOY Y HASTA EL VIERNES 18-12-26 (DÍA DEL CIERRE DEFINITIVO), ESTARÉ REVISANDO SUS ACTIVIDADES
-MUCHO ÉXITO EN EL TRAYECTO
-Ver el mensaje en su contexto
-Cambie sus preferencias de resumen del foro
-
-## ERG-532: Bloque 3 — *hace 9 días 16 horas*
-ERG-532
-»
-Foros
-»
-Cartelera Virtual
-»
-Bloque 3
-Bloque 3
-de
-LUIS GAETANO
-- viernes, 11 de diciembre de 2026, 01:20
-Buenas noches chicos, estaré recibiendo las actividades del bloque 3 hasta el día  14 de Diciembre.
-Ver el mensaje en su contexto
-Cambie sus preferencias de resumen del foro
-
-## ERG-532: Bloque 1 y 2 — *hace 9 días 16 horas*
-ERG-532
-»
-Foros
-»
-Cartelera Virtual
-»
-Bloque 1 y 2
-Bloque 1 y 2
-de
-LUIS GAETANO
-- viernes, 11 de diciembre de 2026, 01:15
-Buenas noches Chicos, revisar sus calificaciones para el Bloque 1 y 2, desde este momento queda sin efecto cualquier actividad enviada para esos dos bloques.
-Ver el mensaje en su contexto
-Cambie sus preferencias de resumen del foro
-
-## LUIS GAETANO ha hecho un comentario en la tarea Observando y mejorando — *hace 9 días 17 horas*
-ERG-532
-->
-Tarea
-->
-Observando y mejorando
-LUIS GAETANO ha aportado alguna retroalimentación en su entrega de la tarea '
-Observando y mejorando
-'
-Puede verla añadida
-a su entrega
-.
-
-## LUIS GAETANO ha hecho un comentario en la tarea Vamos a medirnos — *hace 9 días 17 horas*
-ERG-532
-->
-Tarea
-->
-Vamos a medirnos
-LUIS GAETANO ha aportado alguna retroalimentación en su entrega de la tarea '
-Vamos a medirnos
-'
-Puede verla añadida
-a su entrega
-.
-
-## LUIS GAETANO ha hecho un comentario en la tarea Presentemos los principios — *hace 9 días 17 horas*
-ERG-532
-->
-Tarea
-->
-Presentemos los principios
-LUIS GAETANO ha aportado alguna retroalimentación en su entrega de la tarea '
-Presentemos los principios
-'
-Puede verla añadida
-a su entrega
-.
-
-## Usted ha realizado su entrega en la tarea Observando y mejorando — *hace 9 días 18 horas*
-ERG-532
-->
-Tarea
-->
-Observando y mejorando
-Usted ha realizado una entrega en la tarea para '
-Observando y mejorando
-'.
-Puede ver el estado de su
-entrega
-.
-
-## ANR-543: BLOQUE 3 — *hace 9 días 22 horas*
+## ANR-543: BLOQUE 3 — *hace 13 días 2 horas*
 ANR-543
 »
 Foros
@@ -544,20 +418,7 @@ Conocer el riesgo y aplicarlo a tiempo protege la vida, la salud y el entorno �
 Ver el mensaje en su contexto
 Cambie sus preferencias de resumen del foro
 
-## ISNEIDY CONTRERAS ha hecho un comentario en la tarea Los Informantes — *hace 10 días 4 horas*
-TOX-443
-->
-Tarea
-->
-Los Informantes
-ISNEIDY CONTRERAS ha aportado alguna retroalimentación en su entrega de la tarea '
-Los Informantes
-'
-Puede verla añadida
-a su entrega
-.
-
-## Usted ha realizado su entrega en la tarea Presentemos los principios — *hace 10 días 20 horas*
+## Usted ha realizado su entrega en la tarea Presentemos los principios — *hace 13 días 23 horas*
 ERG-532
 ->
 Tarea
@@ -570,7 +431,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea La ejecución — *hace 11 días 18 horas*
+## Usted ha realizado su entrega en la tarea La ejecución — *hace 14 días 21 horas*
 ANR-543
 ->
 Tarea
@@ -583,7 +444,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Vamos a medirnos — *hace 12 días 10 horas*
+## Usted ha realizado su entrega en la tarea Vamos a medirnos — *hace 15 días 13 horas*
 ERG-532
 ->
 Tarea
@@ -596,7 +457,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Vamos a medirnos — *hace 12 días 10 horas*
+## Usted ha realizado su entrega en la tarea Vamos a medirnos — *hace 15 días 13 horas*
 ERG-532
 ->
 Tarea
@@ -609,7 +470,7 @@ Puede ver el estado de su
 entrega
 .
 
-## TOX-443: ¡¡Inicio Bloque 03!! — *hace 12 días 21 horas*
+## TOX-443: ¡¡Inicio Bloque 03!! — *hace 16 días*
 TOX-443
 »
 Foros
@@ -628,7 +489,7 @@ Que les vaya excelente a todos, estaré atenta por cualquier duda que se les pre
 Ver el mensaje en su contexto
 Cambie sus preferencias de resumen del foro
 
-## SEC-500-3: SEMANA 11 — *hace 13 días 3 horas*
+## SEC-500-3: SEMANA 11 — *hace 16 días 6 horas*
 SEC-500-3
 »
 Foros
@@ -662,7 +523,7 @@ Estoy a sus ordenes
 Ver el mensaje en su contexto
 Cambie sus preferencias de resumen del foro
 
-## Usted ha realizado su entrega en la tarea Empleando los conceptos — *hace 13 días 17 horas*
+## Usted ha realizado su entrega en la tarea Empleando los conceptos — *hace 16 días 21 horas*
 ERG-532
 ->
 Tarea
@@ -675,7 +536,7 @@ Puede ver el estado de su
 entrega
 .
 
-## ISNEIDY CONTRERAS ha hecho un comentario en la tarea El Registro — *hace 14 días 3 horas*
+## ISNEIDY CONTRERAS ha hecho un comentario en la tarea El Registro — *hace 17 días 6 horas*
 TOX-443
 ->
 Tarea
@@ -688,7 +549,7 @@ Puede verla añadida
 a su entrega
 .
 
-## Usted ha realizado su entrega en la tarea Identifica los factores — *hace 14 días 18 horas*
+## Usted ha realizado su entrega en la tarea Identifica los factores — *hace 17 días 22 horas*
 7-GPM-243_1
 ->
 Tarea
@@ -701,7 +562,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Identifica los factores — *hace 14 días 18 horas*
+## Usted ha realizado su entrega en la tarea Identifica los factores — *hace 17 días 22 horas*
 7-GPM-243_1
 ->
 Tarea
@@ -714,7 +575,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Eres parte de un todo — *hace 14 días 20 horas*
+## Usted ha realizado su entrega en la tarea Eres parte de un todo — *hace 18 días*
 7-GPM-243_1
 ->
 Tarea
@@ -727,7 +588,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea Diagrama de Procesos — *hace 15 días 7 horas*
+## Usted ha realizado su entrega en la tarea Diagrama de Procesos — *hace 18 días 11 horas*
 TOX-443
 ->
 Tarea
@@ -740,7 +601,7 @@ Puede ver el estado de su
 entrega
 .
 
-## Usted ha realizado su entrega en la tarea El Registro — *hace 15 días 18 horas*
+## Usted ha realizado su entrega en la tarea El Registro — *hace 18 días 21 horas*
 TOX-443
 ->
 Tarea
@@ -753,7 +614,7 @@ Puede ver el estado de su
 entrega
 .
 
-## 7-GPM-243_1: CIERRE DEL BLOQUE 2 — *hace 15 días 20 horas*
+## 7-GPM-243_1: CIERRE DEL BLOQUE 2 — *hace 18 días 23 horas*
 7-GPM-243_1
 »
 Foros
@@ -774,7 +635,7 @@ ES POR ESO QUE DESDE YA SE ACTIVARÁ LA ÚLTIMA ACTIVIDAD DEL BLOQUE 3
 Ver el mensaje en su contexto
 Cambie sus preferencias de resumen del foro
 
-## ROSSANA OTERO ha hecho un comentario en la tarea Hagamos un ANR — *hace 15 días 22 horas*
+## ROSSANA OTERO ha hecho un comentario en la tarea Hagamos un ANR — *hace 19 días 1 hora*
 ANR-543
 ->
 Tarea
@@ -785,4 +646,17 @@ Hagamos un ANR
 '
 Puede verla añadida
 a su entrega
+.
+
+## Usted ha realizado su entrega en la tarea Los Informantes — *hace 19 días 4 horas*
+TOX-443
+->
+Tarea
+->
+Los Informantes
+Usted ha realizado una entrega en la tarea para '
+Los Informantes
+'.
+Puede ver el estado de su
+entrega
 .
