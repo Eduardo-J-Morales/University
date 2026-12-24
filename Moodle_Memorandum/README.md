@@ -48,6 +48,7 @@ Cada carpeta de materia incluye `Actividades_Adjuntos_y_Links.md`, resultado del
 - `Actividades/`: consignas de tareas, estado de entrega, cuestionarios y glosarios
 - `Recursos_Descargados/`: PDFs, DOCXs, presentaciones y tus archivos enviados descargados de Moodle
 - `Enlaces_y_Videos.md`: videos y enlaces externos (Drive, Canva, Genially, etc.)
+- `HTML_Raw/`: capturas `.html` originales de Moodle (vista del curso, secciones, calificaciones, páginas, libros, foros y actividades — 195 archivos en total incluyendo `Sitio_General/HTML_Raw/`)
 
 ## Nota sobre seguridad
 Este archivo no almacena contraseñas ni cookies de sesión.
